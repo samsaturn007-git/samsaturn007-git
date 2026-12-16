@@ -1,50 +1,48 @@
-![Samuel Dsouza, full-stack developer and hackathon builder. Web, mobile and developer tools.](assets/showcase/banner.png)
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/orbit/saturn-small.png">
+  <img src="assets/orbit/saturn.png" width="100%" alt="Samuel D’souza, full-stack developer working on browser testing, web and mobile apps">
+</picture>
 
-[Portfolio](https://samuel-portfolio-topaz.vercel.app) · [LinkedIn](https://www.linkedin.com/in/samuel-dsouza) · [Hackathons](#hackathons) · [Tech stack](#tech-stack)
+I build tools for debugging browser tests. With **TestGrid**, I can trace a failed run back to the worker that picked it up. With **ReproStamp**, I can show a reviewer the exact same test failing before my patch and passing after it.
 
-## Currently building
+[Portfolio](https://samuel-portfolio-topaz.vercel.app) · [LinkedIn](https://www.linkedin.com/in/samuel-dsouza) · [All repositories](https://github.com/samsaturn007-git?tab=repositories)
 
-### [TestGrid](https://github.com/samsaturn007-git/TestGrid)
+## [TestGrid](https://github.com/samsaturn007-git/TestGrid)
 
-I’m building a browser test orchestration platform with a durable queue, Playwright workers, and a live dashboard for run timelines, logs, screenshots, and traces.
+TestGrid runs Playwright suites across Chromium, Firefox and WebKit. I use Spring Boot and RabbitMQ to distribute the work and PostgreSQL to track each attempt. If a worker dies, the dashboard keeps the interrupted attempt alongside its retry. You can see where the first worker stopped and how long recovery took.
 
-[![TestGrid’s run timeline for a demo run, showing two attempts, worker heartbeats, and stored artifacts. Runs move from the Spring Boot API through RabbitMQ and Playwright to the dashboard.](assets/showcase/testgrid.png)](https://github.com/samsaturn007-git/TestGrid)
+<a href="https://github.com/samsaturn007-git/TestGrid/blob/main/docs/evidence/chaos/2026-12-07/scoreboard.md">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/orbit/recovery-small.png">
+    <img src="assets/orbit/recovery.png" width="100%" alt="All 100 trials passed on 7 December 2026. Median recovery took 78.4 seconds for a worker killed mid-run, 43.5 for a broker restart and 2.3 for a duplicate message.">
+  </picture>
+</a>
 
-[Repository](https://github.com/samsaturn007-git/TestGrid) · [Architecture](https://github.com/samsaturn007-git/TestGrid/blob/main/docs/ARCHITECTURE.md) · [Build progress](https://github.com/samsaturn007-git/TestGrid/blob/main/PROGRESS.md)
+**[Explore recorded runs](https://samsaturn007-git.github.io/TestGrid/)** · [See all ten recovery drills](https://github.com/samsaturn007-git/TestGrid/blob/main/docs/evidence/chaos/2026-12-07/scoreboard.md) · [Architecture](https://github.com/samsaturn007-git/TestGrid#architecture)
+
+## [ReproStamp](https://github.com/samsaturn007-git/ReproStamp)
+
+In my checkout demo, entering a $10 discount code makes the order **more expensive**. My Python CLI runs the same test before and after a patch, then saves the screenshots, traces and results in a receipt you can replay.
+
+<a href="https://samsaturn007-git.github.io/ReproStamp/">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/orbit/receipt-small.png">
+    <img src="assets/orbit/receipt.png" width="100%" alt="SAVE10 on a $100 order. The original and the first patch both charged $110. The fix charged $90.">
+  </picture>
+</a>
+
+**[Compare the receipts](https://samsaturn007-git.github.io/ReproStamp/)** · [Walk through the bug](https://github.com/samsaturn007-git/ReproStamp/blob/main/docs/demo/README.md) · [Run it locally](https://github.com/samsaturn007-git/ReproStamp#explore-a-receipt-locally)
+
+## Web and mobile work
+
+I built [Arthik360](https://samuel-portfolio-topaz.vercel.app/work/arthik360) during my internship at **Genofin Labs**, connecting identity verification and investment data to a React dashboard. At **TechEntrepreneurs**, I worked on iOS and Android apps in React Native and Flutter.
+
+[Smart X](https://samuel-portfolio-topaz.vercel.app/work/smart-x) and [Smart City Management AI](https://samuel-portfolio-topaz.vercel.app/work/smart-city) show two sides of the same city. Residents can report problems from their phones, and operators can review alerts alongside sensor readings.
 
 ## Hackathons
 
-I enjoy teaming up around a real problem, building under a deadline, and demoing something people can try.
+- **First place** · DBIT CodeVerse, Mumbai
+- **Grand finalist** · Smart India Hackathon 2025
+- **Runner-up** · PVG Pune Hackathon
 
-<picture>
-  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/showcase/hackathons-mobile.png">
-  <img src="assets/showcase/hackathons.png" alt="First place, DBIT CodeVerse Mumbai. Grand finalist, Smart India Hackathon 2025. Runner-up, PVG Pune Hackathon.">
-</picture>
-
-**Community leadership** · Creative Head, Computer Society of India (CSI)
-
-## Selected projects
-
-<p align="center">
-  <a href="https://samuel-portfolio-topaz.vercel.app/work/arthik360"><img width="32%" src="assets/showcase/arthik360.png" alt="Arthik360 fintech case study"></a>
-  <a href="https://samuel-portfolio-topaz.vercel.app/work/smart-x"><img width="32%" src="assets/showcase/smart-x.png" alt="Smart X civic mobile case study"></a>
-  <a href="https://samuel-portfolio-topaz.vercel.app/work/smart-city"><img width="32%" src="assets/showcase/smart-city.png" alt="Smart City Management AI case study"></a>
-</p>
-
-- **[Arthik360](https://samuel-portfolio-topaz.vercel.app/work/arthik360)** brings expenses, assets, and investment performance into one dashboard. Built during my full-stack internship at Genofin Labs with React, Node.js, and Firebase.
-- **[Smart X](https://samuel-portfolio-topaz.vercel.app/work/smart-x)** is an Android app for traffic routing, air-quality readings, public alerts, and citizen reports. Built with React Native, TypeScript, and Supabase.
-- **[Smart City Management AI](https://samuel-portfolio-topaz.vercel.app/work/smart-city)** brings IoT sensor readings and urban alerts into an operations dashboard connected to Smart X.
-
-[Portfolio source](https://github.com/samsaturn007-git/Portfolio) · [UrbanX](https://github.com/samsaturn007-git/UrbanX) · [Knee](https://github.com/samsaturn007-git/Knee) · [Finna Credit](https://github.com/samsaturn007-git/finna-credit-app) · [Price Compare](https://github.com/samsaturn007-git/price-compare-py) · [All repositories](https://github.com/samsaturn007-git?tab=repositories)
-
-## Tech stack
-
-<picture>
-  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/showcase/stack-mobile.png">
-  <img src="assets/showcase/stack.png" alt="Languages and runtimes include Java, TypeScript, Node.js, and Python. Web and mobile tools include React, React Native, Next.js, Flutter, and Tailwind CSS. Backend and data tools include Spring Boot, PostgreSQL, Supabase, and Firebase. Testing and delivery tools include Playwright, Docker, GitHub Actions, and RabbitMQ.">
-</picture>
-
-## Experience
-
-- **Genofin Labs** · Full-stack web development intern, June–August 2025. Built Arthik360 and integrated identity verification, investment data, and interactive charts.
-- **TechEntrepreneurs** · Mobile application development intern, March–June 2025. Worked on cross-platform iOS and Android apps with React Native and Flutter.
+**Creative Head** · Computer Society of India (CSI)

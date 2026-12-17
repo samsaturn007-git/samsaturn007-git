@@ -1,15 +1,32 @@
 <picture>
-  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/orbit/saturn-small.png">
-  <img src="assets/orbit/saturn.png" width="100%" alt="Samuel D’souza, full-stack developer working on browser testing, web and mobile apps">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/launch/samuel-small.webp">
+  <img src="assets/launch/samuel.webp" width="100%" alt="Samuel D’souza · Full-stack developer · macOS, browser testing and web">
 </picture>
 
-I build tools for debugging browser tests. With **TestGrid**, I can trace a failed run back to the worker that picked it up. With **ReproStamp**, I can show a reviewer the exact same test failing before my patch and passing after it.
+I build Mac apps and developer tools. My latest project, **[Bowtie](https://github.com/samsaturn007-git/Bowtie)**, lets you scroll through open windows from the keyboard or trackpad.
 
-[Portfolio](https://samuel-portfolio-topaz.vercel.app) · [LinkedIn](https://www.linkedin.com/in/samuel-dsouza) · [All repositories](https://github.com/samsaturn007-git?tab=repositories)
+[Portfolio](https://samuel-portfolio-topaz.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/samuel-dsouza) &nbsp;·&nbsp; [All repositories](https://github.com/samsaturn007-git?tab=repositories)
 
-## [TestGrid](https://github.com/samsaturn007-git/TestGrid)
+<a href="https://github.com/samsaturn007-git/Bowtie">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/Bowtie/main/docs/images/Bowtie.webp">
+    <img src="assets/launch/bowtie.webp" width="100%" alt="Featured project · Bowtie, a scrolling window manager for Mac. The playground shows a road trip across Finder, Safari and Notes.">
+  </picture>
+</a>
 
-TestGrid runs Playwright suites across Chromium, Firefox and WebKit. I use Spring Boot and RabbitMQ to distribute the work and PostgreSQL to track each attempt. If a worker dies, the dashboard keeps the interrupted attempt alongside its retry. You can see where the first worker stopped and how long recovery took.
+**[Bowtie for Mac](https://github.com/samsaturn007-git/Bowtie)** &nbsp;·&nbsp; SwiftUI, AppKit, Rust
+
+Keep your editor wide, stack the terminal under your browser, and scroll sideways to your notes. I built the workspace and menu bar controls in SwiftUI and AppKit, with a Rust window engine based on [Paneru](https://github.com/karinushka/paneru).
+
+Try it in the **playground**. Plan a road trip across six sample apps and test every layout before giving Bowtie access to your windows.
+
+**[Explore Bowtie](https://github.com/samsaturn007-git/Bowtie)** &nbsp;·&nbsp; [See the eight layouts](https://github.com/samsaturn007-git/Bowtie#layouts) &nbsp;·&nbsp; [Build it on your Mac](https://github.com/samsaturn007-git/Bowtie#install)
+
+## Browser testing tools
+
+### [TestGrid](https://github.com/samsaturn007-git/TestGrid)
+
+What happens when a worker dies halfway through a Playwright run? TestGrid keeps the interrupted attempt alongside its retry. I built the system with Spring Boot, RabbitMQ, and PostgreSQL, then ran 100 recovery trials across ten failure scenarios.
 
 <a href="https://github.com/samsaturn007-git/TestGrid/blob/main/docs/evidence/chaos/2026-12-07/scoreboard.md">
   <picture>
@@ -20,7 +37,7 @@ TestGrid runs Playwright suites across Chromium, Firefox and WebKit. I use Sprin
 
 **[Explore recorded runs](https://samsaturn007-git.github.io/TestGrid/)** · [See all ten recovery drills](https://github.com/samsaturn007-git/TestGrid/blob/main/docs/evidence/chaos/2026-12-07/scoreboard.md) · [Architecture](https://github.com/samsaturn007-git/TestGrid#architecture)
 
-## [ReproStamp](https://github.com/samsaturn007-git/ReproStamp)
+### [ReproStamp](https://github.com/samsaturn007-git/ReproStamp)
 
 In my checkout demo, entering a $10 discount code makes the order **more expensive**. My Python CLI runs the same test before and after a patch, then saves the screenshots, traces and results in a receipt you can replay.
 

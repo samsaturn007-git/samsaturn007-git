@@ -1,18 +1,22 @@
+<p>
 <picture>
   <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/launch/samuel-small.webp">
   <img src="assets/launch/samuel.webp" width="100%" alt="Samuel D’souza · Full-stack developer · macOS, browser testing and web">
 </picture>
+</p>
 
 I build Mac apps and developer tools. My latest project, **[Bowtie](https://github.com/samsaturn007-git/Bowtie)**, lets you scroll through open windows from the keyboard or trackpad.
 
 [Portfolio](https://samuel-portfolio-topaz.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/samuel-dsouza) &nbsp;·&nbsp; [All repositories](https://github.com/samsaturn007-git?tab=repositories)
 
+<p>
 <a href="https://github.com/samsaturn007-git/Bowtie">
   <picture>
     <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/Bowtie/main/docs/images/Bowtie.webp">
     <img src="assets/launch/bowtie.webp" width="100%" alt="Featured project · Bowtie, a scrolling window manager for Mac. The playground shows a road trip across Finder, Safari and Notes.">
   </picture>
 </a>
+</p>
 
 **[Bowtie for Mac](https://github.com/samsaturn007-git/Bowtie)** &nbsp;·&nbsp; SwiftUI, AppKit, Rust
 

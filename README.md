@@ -24,7 +24,7 @@ Keep your editor wide, stack the terminal under your browser, and scroll sideway
 
 Try it in the **playground**. Plan a road trip across six sample apps and test every layout before giving Bowtie access to your windows.
 
-**[Explore Bowtie](https://github.com/samsaturn007-git/Bowtie)** &nbsp;·&nbsp; [See the eight layouts](https://github.com/samsaturn007-git/Bowtie#layouts) &nbsp;·&nbsp; [Build it on your Mac](https://github.com/samsaturn007-git/Bowtie#install)
+**[Explore Bowtie](https://github.com/samsaturn007-git/Bowtie)** &nbsp;·&nbsp; [See the eight layouts](https://github.com/samsaturn007-git/Bowtie#layouts) &nbsp;·&nbsp; [Download the Apple silicon DMG](https://github.com/samsaturn007-git/Bowtie/releases/latest/download/Bowtie-Apple-Silicon.dmg)
 
 ## Browser testing tools
 

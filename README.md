@@ -60,6 +60,14 @@ I built [Arthik360](https://samuel-portfolio-topaz.vercel.app/work/arthik360) du
 
 [Smart X](https://samuel-portfolio-topaz.vercel.app/work/smart-x) and [Smart City Management AI](https://samuel-portfolio-topaz.vercel.app/work/smart-city) show two sides of the same city. Residents can report problems from their phones, and operators can review alerts alongside sensor readings.
 
+## Data and visualization
+
+[**CropGuard AI**](https://github.com/samsaturn007-git/cropguard-ai) puts a field’s current condition beside a 48-hour forecast. In this wheat demo, rising heat risk is easier to interpret when the chart sits next to the weather variables driving it.
+
+[![CropGuard wheat demo with the 48-hour forecast and model drivers](https://raw.githubusercontent.com/samsaturn007-git/cropguard-ai/master/docs/screenshots/wheat-forecast.png)](https://github.com/samsaturn007-git/cropguard-ai#demo-scenarios)
+
+[**LeakWatch**](https://github.com/samsaturn007-git/leakwatch-mgnrega) follows a different question. When a district’s spending looks unusual, which indicators explain the ranking? You can [trace a score back to the data](https://github.com/samsaturn007-git/leakwatch-mgnrega#audit-one-score).
+
 ## Hackathons
 
 - **First place** · DBIT CodeVerse, Mumbai

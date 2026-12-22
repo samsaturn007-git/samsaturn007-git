@@ -7,7 +7,7 @@
 
 I build Mac apps and developer tools. My latest project, **[Bowtie](https://github.com/samsaturn007-git/Bowtie)**, lets you scroll through open windows from the keyboard or trackpad.
 
-[Portfolio](https://samuel-portfolio-topaz.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/samuel-dsouza) &nbsp;·&nbsp; [All repositories](https://github.com/samsaturn007-git?tab=repositories)
+[Portfolio](https://samueldsouza.is-a.dev/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/samuel-dsouza) &nbsp;·&nbsp; [All repositories](https://github.com/samsaturn007-git?tab=repositories)
 
 <p>
 <a href="https://github.com/samsaturn007-git/Bowtie">
@@ -56,9 +56,9 @@ In my checkout demo, entering a $10 discount code makes the order **more expensi
 
 ## Web and mobile work
 
-I built [Arthik360](https://samuel-portfolio-topaz.vercel.app/work/arthik360) during my internship at **Genofin Labs**, connecting identity verification and investment data to a React dashboard. At **TechEntrepreneurs**, I worked on iOS and Android apps in React Native and Flutter.
+I built [Arthik360](https://samueldsouza.is-a.dev/work/arthik360) during my internship at **Genofin Labs**, connecting identity verification and investment data to a React dashboard. At **TechEntrepreneurs**, I worked on iOS and Android apps in React Native and Flutter.
 
-[Smart X](https://samuel-portfolio-topaz.vercel.app/work/smart-x) and [Smart City Management AI](https://samuel-portfolio-topaz.vercel.app/work/smart-city) show two sides of the same city. Residents can report problems from their phones, and operators can review alerts alongside sensor readings.
+[Smart X](https://samueldsouza.is-a.dev/work/smart-x) and [Smart City Management AI](https://samueldsouza.is-a.dev/work/smart-city) show two sides of the same city. Residents can report problems from their phones, and operators can review alerts alongside sensor readings.
 
 ## Data and visualization
 

@@ -2,7 +2,7 @@
 
 - **Banner.** The circuit-board illustration was generated with the built-in ImageGen tool. The banner title and layout were added separately.
 - **Tech stack.** Brand marks are from [Devicon](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6). [MIT license](licenses/Devicon-MIT.txt).
-- **Project imagery.** The [TestGrid screenshot](https://github.com/samsaturn007-git/TestGrid/blob/main/docs/evidence/raw/prd-06-ac5-timeline.png) shows a demo test run. The [portfolio case studies](https://samuel-portfolio-topaz.vercel.app/#work) use interactive reconstructions with sample data.
+- **Project imagery.** The [TestGrid screenshot](https://github.com/samsaturn007-git/TestGrid/blob/main/docs/evidence/raw/prd-06-ac5-timeline.png) shows a demo test run. The [portfolio case studies](https://samueldsouza.is-a.dev/#work) use interactive reconstructions with sample data.
 
 ## Banner prompt
 

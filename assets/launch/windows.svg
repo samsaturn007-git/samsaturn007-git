@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 168" fill="#251d54">
+  <title>Bowtie</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.4" fill="#9880ef" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="464" height="168" rx="16" fill="#e4ddff"/>
+  <rect x="236" width="228" height="168" rx="16" fill="url(#dots)"/>
+  <text x="26" y="63" font-family="monospace" font-size="18" letter-spacing="2">WINDOWS ON MAC</text>
+  <text x="24" y="119" font-family="Georgia,serif" font-size="58">Bowtie</text>
+  <g stroke="#251d54" stroke-width="3">
+    <rect x="278" y="34" width="94" height="100" rx="10" fill="#fff"/>
+    <rect x="380" y="34" width="59" height="46" rx="9" fill="#9880ef"/>
+    <rect x="380" y="88" width="59" height="46" rx="9" fill="#ffad91"/>
+    <path d="M278 54h94M380 49h59M380 103h59"/>
+  </g>
+  <path d="M308 74l15 14-15 14m20 0h16" fill="none" stroke="#9880ef" stroke-width="6"/>
+  <circle cx="291" cy="44" r="3"/><circle cx="301" cy="44" r="3"/>
+</svg>

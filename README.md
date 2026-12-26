@@ -1,30 +1,27 @@
-<p>
-<picture>
-  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/samsaturn007-git/samsaturn007-git/main/assets/launch/samuel-small.webp">
-  <img src="assets/launch/samuel.webp" width="100%" alt="Samuel D’souza · Full-stack developer · macOS, browser testing and web">
-</picture>
-</p>
+<a href="https://samueldsouza.is-a.dev/"><img src="assets/horizon/samuel.svg" width="100%" alt="Samuel D’souza · Full-stack developer in Mumbai, India"></a>
 
-I build desktop apps, video editors and browser testing tools. [**Portfolio ↗**](https://samueldsouza.is-a.dev/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/samuel-dsouza)
+I build desktop apps and developer tools. &nbsp; [**Portfolio ↗**](https://samueldsouza.is-a.dev/) &nbsp; · &nbsp; [All projects](https://samueldsouza.is-a.dev/projects) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/samuel-dsouza)
 
 <p align="center">
-  <a href="https://github.com/samsaturn007-git/Floppy"><img src="assets/launch/floppy.svg" width="49%" alt="Floppy · Storage and backups for Mac and Windows"></a>
-  <a href="https://github.com/samsaturn007-git/Bowtie"><img src="assets/launch/windows.svg" width="49%" alt="Bowtie · A scrolling window manager for Mac"></a>
+  <a href="https://github.com/samsaturn007-git/Bowtie"><img src="assets/horizon/bowtie.svg" width="49%" alt="Bowtie · A scrolling window manager for Mac"></a>
+  <a href="https://github.com/samsaturn007-git/Floppy"><img src="assets/horizon/floppy.svg" width="49%" alt="Floppy · Storage and verified backups for Mac and Windows"></a>
 </p>
 
-[**Floppy**](https://github.com/samsaturn007-git/Floppy) maps disk usage, finds duplicates and checks every backup against the original. [Mac release and Windows preview ↗](https://github.com/samsaturn007-git/Floppy/releases)
+**[Bowtie](https://github.com/samsaturn007-git/Bowtie)** puts your Mac windows on a scrolling desktop. Group them into stacks and tabs, then restore the whole workspace with a shortcut. [Try the playground ↗](https://github.com/samsaturn007-git/Bowtie#try-bowtie-20)
 
-[**Bowtie**](https://github.com/samsaturn007-git/Bowtie) lets you tile, stack and scroll through Mac windows. Try [eight layouts](https://github.com/samsaturn007-git/Bowtie#layouts) in the playground.
+**[Floppy](https://github.com/samsaturn007-git/Floppy)** shows what fills your disk, mounts cloud drives and checks each backup by reading the copy back. [Mac release and Windows preview ↗](https://github.com/samsaturn007-git/Floppy/releases)
 
-### Browser testing
+### Walkthroughs
 
-- [**TestGrid**](https://github.com/samsaturn007-git/TestGrid) recovers interrupted Playwright runs across three browsers. [Explore the runs ↗](https://samsaturn007-git.github.io/TestGrid/)
-- [**ReproStamp**](https://github.com/samsaturn007-git/ReproStamp) runs the same test before and after a fix. [Replay the $10 discount bug ↗](https://samsaturn007-git.github.io/ReproStamp/)
+- **[TestGrid](https://github.com/samsaturn007-git/TestGrid)** · [Follow a Playwright run](https://samsaturn007-git.github.io/TestGrid/) across three browsers. The scheduler passed [100 recovery drills](https://github.com/samsaturn007-git/TestGrid/blob/main/docs/evidence/chaos/2026-12-07/scoreboard.md), including worker crashes and duplicate deliveries.
+- **[RelayGo](https://github.com/samsaturn007-git/RelayGo)** · [Watch Claude Code hand a bug to Codex](https://github.com/samsaturn007-git/RelayGo#terminal-demo), then review the fix in the original chat. [Get it on npm](https://www.npmjs.com/package/relaygo).
+- **[ReproStamp](https://github.com/samsaturn007-git/ReproStamp)** · [Replay a checkout bug](https://samsaturn007-git.github.io/ReproStamp/) where a discount increased the bill. Compare the same test on both commits, down to the browser traces.
+- **[LeakWatch](https://github.com/samsaturn007-git/leakwatch-mgnrega)** · [Audit a district’s score](https://github.com/samsaturn007-git/leakwatch-mgnrega#audit-one-score) by tracing unusual rural employment spending back to the public records.
 
-### Private projects
+### Video editing
 
-**ZenEdits** helps editors match product shots across a cosmetics collection. **SigmaEdits** turns talking-head footage into a first cut in each client’s style.
+Two private projects explore different parts of an editor’s workflow. **ZenEdits** matches product shots across a cosmetics collection. **SigmaEdits** assembles a first cut from talking-head footage in each client’s style.
 
 ---
 
-**DBIT CodeVerse winner** &nbsp; · &nbsp; **Smart India Hackathon 2025 grand finalist** &nbsp; · &nbsp; [More work ↗](https://samueldsouza.is-a.dev/projects)
+**DBIT CodeVerse winner** &nbsp; · &nbsp; **Smart India Hackathon 2025 grand finalist** &nbsp; · &nbsp; [Our air quality simulator ↗](https://github.com/samsaturn007-git/urbanx-air-quality)

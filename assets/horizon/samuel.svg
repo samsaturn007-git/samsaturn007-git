@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="310" viewBox="0 0 1080 310">
+  <title>Samuel D’souza · Full-stack developer in Mumbai, India</title>
+  <style>
+    @media (max-width: 560px) {
+      #role { transform: translate(54px, 73px) scale(1.65) translate(-54px, -73px); }
+      #place { transform: translate(66px, 228px) scale(1.55) translate(-66px, -228px); }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1080" height="310" rx="21"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#071f27"/><stop offset=".55" stop-color="#155258"/>
+      <stop offset=".84" stop-color="#e1ac70"/><stop offset="1" stop-color="#f9c471"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#081f25"/><stop offset=".32" stop-color="#081f25" stop-opacity=".95"/>
+      <stop offset=".65" stop-color="#081f25" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="amber" x2=".28" y2="1">
+      <stop stop-color="#fff2b6"/><stop offset=".45" stop-color="#ffb965"/>
+      <stop offset=".75" stop-color="#fa7e45"/><stop offset="1" stop-color="#c45338"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffb569" stop-opacity=".52"/><stop offset="1" stop-color="#ffb569" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="screen" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle r=".85" cx="1" cy="1" fill="#142834"/>
+      <circle r=".85" cx="3" cy="3" fill="#142834"/>
+    </pattern>
+    <path id="spark" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12"/>
+    <path id="pine" d="M0 0l-2 5 1-1-3 6 2-1-4 7 3-1-5 8 4-1-6 9 8-2v5h4v-5l8 2-6-9 4 1-5-8 3 1-4-7 2 1-3-6 1 1z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 16) scale(.65)"/>
+      <use xlink:href="#pine" transform="translate(8 7) scale(.86)"/>
+      <use xlink:href="#pine" transform="translate(18 15) scale(.8)"/>
+      <use xlink:href="#pine" transform="translate(30 1) scale(1.05)"/>
+      <use xlink:href="#pine" transform="translate(42 14) scale(.7)"/>
+      <use xlink:href="#pine" transform="translate(49 9) scale(.9)"/>
+      <use xlink:href="#pine" transform="translate(60 17) scale(.58)"/>
+    </g>
+    <clipPath id="disk"><circle r="94"/></clipPath>
+    <g id="rings" fill="none" stroke="#ffe2a1">
+      <ellipse rx="191" ry="30" stroke-width="1.6"/>
+      <ellipse rx="182" ry="26" stroke-width="5"/>
+      <ellipse rx="176" ry="23" stroke-width="1.8"/>
+      <ellipse rx="157" ry="18" stroke-width="1.2"/>
+    </g>
+    <clipPath id="front"><rect x="-205" width="410" height="45"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="310" fill="url(#sky)"/>
+    <ellipse cx="832" cy="150" rx="278" ry="256" fill="url(#halo)"/>
+    <g fill="#ffedca">
+      <use xlink:href="#spark" transform="translate(690 64) scale(.92)"/>
+      <use xlink:href="#spark" transform="translate(980 152) scale(1.2)"/>
+      <use xlink:href="#spark" transform="translate(948 29) scale(.68)"/>
+      <use xlink:href="#spark" transform="translate(570 46) scale(.6)"/>
+      <use xlink:href="#spark" transform="translate(1044 82) scale(.42)"/>
+      <use xlink:href="#spark" transform="translate(615 193) scale(.5)"/>
+      <circle cx="738" cy="36" r="2"/><circle cx="722" cy="103" r="2"/>
+      <circle cx="661" cy="117" r="1"/><circle cx="637" cy="61" r="1.2"/>
+      <circle cx="778" cy="18" r="1.1"/><circle cx="964" cy="116" r="1.6"/>
+      <circle cx="934" cy="176" r="1.2"/><circle cx="641" cy="24" r="1"/>
+      <circle cx="997" cy="43" r="1.4"/><circle cx="1039" cy="129" r="1"/>
+      <circle cx="901" cy="34" r="1.5"/><circle cx="669" cy="181" r="1.5"/>
+      <path d="M517 82l91-34-83 34z" opacity=".65"/>
+    </g>
+    <g transform="translate(832 136) rotate(-18)">
+      <use xlink:href="#rings"/>
+      <circle r="94" fill="url(#amber)"/>
+      <g clip-path="url(#disk)">
+        <path d="M-95-61Q0-26 95-61M-95-22Q0 8 95-22M-95 46Q0 78 95 46" stroke="#fff6c6" stroke-width="9" opacity=".3" fill="none"/>
+        <path d="M-95-72Q0-37 95-72M-95-11Q0 20 95-11M-95 54Q0 86 95 54" stroke="#de683b" stroke-width="3" opacity=".55" fill="none"/>
+        <path d="M-101 2Q0 46 101 2V108H-101Z" fill="#8a3032" opacity=".4"/>
+        <circle r="95" fill="url(#screen)" opacity=".32"/>
+      </g>
+      <use xlink:href="#rings" clip-path="url(#front)"/>
+    </g>
+    <path fill="#b3794d" d="M340 280l114-56 56 9 89-28 25 10 19-3 25 8 41-15 19 8 8-3 52 20 35-6 25 6 49-20 9 4 49-24 29 9 76-32 45 13v135H340z"/>
+    <path fill="#735749" d="M312 281l153-49 53 10 21-7 47 5 35-11 50 11 65-19 15 4 10-2 41 18 43-5 51-10 24 6 80-25 82 27v80H312Z"/>
+    <path fill="#23474a" d="M320 262l119-20 65 11 48-9 39 6 47-9 65 16 63-13 88 12 99-36 12 5 62-24 57-37v147H320z"/>
+    <path fill="#103239" d="M0 244l207 22 185-19 61 6 63-2 110 18 78-5 91 16 47-4 41-15 89-13 110-45v108H0Z"/>
+    <g fill="#0a242a">
+      <path d="M0 273l399-5 141 5 165 15 87 7 79-13 104-25 115-42v103H0Z"/>
+      <use xlink:href="#grove" transform="translate(606 255) rotate(6) scale(.9)"/>
+      <use xlink:href="#grove" transform="translate(652 273) rotate(3) scale(.53)"/>
+      <use xlink:href="#grove" transform="translate(686 281) scale(.46)"/>
+      <use xlink:href="#grove" transform="translate(840 275) rotate(-7) scale(.42)"/>
+      <use xlink:href="#grove" transform="translate(872 262) rotate(-6) scale(.6)"/>
+      <use xlink:href="#grove" transform="translate(912 246) rotate(-12) scale(.85)"/>
+      <use xlink:href="#grove" transform="translate(961 219) rotate(-9) scale(1.2)"/>
+      <use xlink:href="#grove" transform="translate(1024 169) rotate(-6) scale(2.1)"/>
+      <use xlink:href="#pine" transform="translate(1065 134) scale(3.15)"/>
+    </g>
+    <rect width="1080" height="310" fill="url(#night)"/>
+    <rect width="1080" height="310" fill="url(#screen)" opacity=".15"/>
+    <g font-family="Menlo,Consolas,monospace" fill="#ffbd76">
+      <g id="role">
+        <path d="M54 73h38" stroke="#ffbd76" stroke-width="3"/>
+        <text x="106" y="79" font-size="19" letter-spacing="3">FULL-STACK DEVELOPER</text>
+      </g>
+      <text x="50" y="178" font-size="84" font-family="Georgia,serif" letter-spacing="-3.6" fill="#fff3db">Samuel D’souza</text>
+      <g id="place">
+        <g transform="translate(66 228)" stroke="#b4d7cb" stroke-width="2.5" fill="none">
+          <path d="M0 13Q-10 2-10-3a10 10 0 1 1 20 0Q10 2 0 13Z"/>
+          <circle cy="-3" r="3"/>
+        </g>
+        <text x="90" y="235" fill="#cee2d9" font-size="22">Mumbai, India</text>
+      </g>
+    </g>
+  </g>
+</svg>
